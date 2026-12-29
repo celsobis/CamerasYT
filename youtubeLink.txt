@@ -1,106 +1,37 @@
-## FORMAT: <channel name> || <channel id> || <category>
-## <channel name> can be anything - either stream or channel name. It will appear on the EPG though.
-## <channel id> is used to match EPG data to the M3U8 playlist, so make it short and with no spaces. End it in '.yt' to show its from YouTube.
-## <category> is used to group streams, so something like 'Music' or 'News' is recommended.
+## FORMAT: <channel name> || <tvg-name> || <tvg-logo> | <group-title>
 
-Chillhop Music (jazzy & lofi hip hop beats) || Chillhop.yt || Music
-https://www.youtube.com/watch?v=5yx6BWlEVcY
+Times Square North 4K (Nova York) || Times Square North 4K || | EarthCam
+https://www.youtube.com/watch?v=ZxCeWQ3Lcig
 
-Avex J-Pop 24/7 || Avex.yt || Music
-https://www.youtube.com/watch?v=tr77RbnfYIU
+Times Square Crossroads (Nova York) || Times Square Crossroads || | EarthCam
+https://www.youtube.com/watch?v=KHy_n-EMWY8
 
-Tomorrowland: One World Radio || TOWR.yt || Music
-https://www.youtube.com/watch?v=wBgSH-CGPzg
+Dublin Temple Bar (Irlanda) || Dublin Temple Bar || | EarthCam
+https://www.youtube.com/watch?v=3nyPER2kzqk
 
-JapanesePod101 Live || JPod101.yt || Education
-https://www.youtube.com/watch?v=c3nH0tIpK68
+Nova Orleans Bourbon Street || Nova Orleans Bourbon Street || | EarthCam
+https://www.youtube.com/watch?v=xqdukYhcGEU
 
-Korea.net Live || KoreaNet.yt || Education
-https://www.youtube.com/watch?v=ym_Tf2dSWGY
+Duval Street - Sloppy Joe's (Key West) || Duval Street Sloppy Joe's || | Key West
+https://www.youtube.com/watch?v=rbMK4p6zUwI
 
-Sky News || SkyNews.yt || News
-https://www.youtube.com/watch?v=9Auq9mYxFEE
+Duval Street - Irish Kevin's (Key West) || Duval Street Irish Kevin's || | Key West
+https://www.youtube.com/watch?v=lcVm-Izrpa0
 
-France 24 (English) || France24En.yt || News
-https://www.youtube.com/watch?v=tkDUSYHoKxE
+Nova York 24/7 (FOX 5) || Nova York FOX 5 || | Cidades
+https://www.youtube.com/watch?v=VGnFLdQW39A
 
-CGTN Europe || CGTN Europe.yt || News
-https://www.youtube.com/watch?v=UP5z9dRC6RU
+Los Angeles Venice Beach || Los Angeles Venice Beach || | Praias Mundo
+https://www.youtube.com/watch?v=EO_1LWqsCNE
 
-CNA || CNA.yt || News
-https://www.youtube.com/watch?v=XWq5kBlakcQ
+Carolina do Norte Emerald Isle || Emerald Isle || | Praias Mundo
+https://www.youtube.com/live/wux9Y_O1K6E
 
-ABC News (US) || ABCNewsUS.yt || News
-https://www.youtube.com/watch?v=OOtxXPaQvoM
+Praia Grande - Ocian (SP) || Praia Grande Ocian || | Praias Brasil
+https://www.youtube.com/watch?v=OSNDUkm6PgY
 
-ABC News (AU) || ABCNewsAU.yt ||  News
-https://www.youtube.com/watch?v=vOTiJkg1voo
+Praia Grande - Tupi (SP) || Praia Grande Tupi || | Praias Brasil
+https://www.youtube.com/watch?v=YT5ckR-fwes
 
-Bloomberg Global || Bloomberg.yt || News
-https://www.youtube.com/watch?v=dp8PhLsUcFE
-
-Euronews || EuronewsEN.yt || News
-https://www.youtube.com/watch?v=pykpO5kQJ98
-
-NDTV 24x7 || NDTV.yt || News
-https://www.youtube.com/watch?v=Nen3UXaWDDE
-
-Al Jazeera English || AlJazeera.yt || News
-https://www.youtube.com/watch?v=gCNeDWCI0vo
-
-TRT World || TRTWorld.yt || News
-https://www.youtube.com/watch?v=5VF4aor94gw
-
-CNBC Marathon || CNBCMarathon.yt || News
-https://www.youtube.com/watch?v=9NyxcX3rhQs
-
-DW News || DWNews.yt || News
-https://www.youtube.com/watch?v=pqabxBKzZ6M
-
-NHK World Japan || NHKWorld.yt || News
-https://www.youtube.com/watch?v=f0lYkdA-Gtw
-
-Relaxing Jazz Piano Radio || JazzRadio.yt || Music
-https://www.youtube.com/watch?v=Dx5qFachd3A
-
-Epidemic Pop || EpidemicPop.yt || Music
-https://www.youtube.com/watch?v=wrEckgZZapI
-
-TOKYO Cafe || TokyoCafe.yt || Music
-https://www.youtube.com/watch?v=6uddGul0oAc
-
-Rainy Jazz: Relaxing Jazz & Bossa Nova Music Radio || RainyJazz.yt || Music
-https://www.youtube.com/watch?v=DSGyEsJ17cI
-
-Little Soul: Music to put you in a better mood || LittleSoul.yt || Music
-https://www.youtube.com/watch?v=XstikgbeTPI
-
-Lofi Girl: lofi hip hop radio (beats to relax/study to) || LofiGirl1.yt || Music
-https://www.youtube.com/watch?v=jfKfPfyJRdk
-
-Lofi Girl: lofi hip hop radio (beats to sleep/chill to) || LofiGirl2.yt || Music
-https://www.youtube.com/watch?v=rUxyKA_-grg
-
-Jazz Cafe Ambience || JazzCafeAmbience.yt || Music
-https://www.youtube.com/watch?v=AEKtQW93OVg
-
-Abao in Tokyo: jazz/lofi hip hop radio || AbaoInTokyo.yt || Music
-https://www.youtube.com/watch?v=HAZoLuME-PU
-
-The Good Life Radio || GoodLifeRadio.yt || Music
-https://www.youtube.com/watch?v=36YnV9STBqc
-
-Vibing with KPop with KBS WORLD TV || KBSWorldKPop.yt || Music
-https://www.youtube.com/watch?v=6OSR_exBXQc
-
-KBS KOREA Live || KBSKorea.yt || News
-https://www.youtube.com/watch?v=OxQQsIvJTTU
-
-FeelingInTheBeat Radio || FeelingInTheBeat.yt || Music
-https://www.youtube.com/watch?v=Ix3kXeAyXfA
-
-NASA Starbase Live || NASALive.yt || Live
-https://www.youtube.com/watch?v=mhJRzQsLZGg
-
-渋谷スクランブル交差点 Shibuya Scramble Crossing Live Camera || ShibuyaScramble.yt || Live
-https://www.youtube.com/watch?v=3kPH7kTphnE
+Balneário Rincão (SC) || Balneário Rincão || | Praias Brasil
+https://www.youtube.com/watch?v=1TMZwwjNJnY
